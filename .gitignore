@@ -1,0 +1,7 @@
+config.py
+data/
+backups/
+*.log
+PAUSE
+__pycache__/
+*.pyc

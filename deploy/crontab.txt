@@ -1,0 +1,4 @@
+# البوت: تشغيلة كل دقيقة، تستطلع واتساب كل 4 ثوانٍ داخلها (القفل داخل bot.py)
+* * * * * python3 /opt/waqf-print/bot.py >/dev/null 2>&1
+# نسخة احتياطية يومية من قاعدة البيانات
+15 2 * * * python3 /opt/waqf-print/bin/backup.py >> /opt/waqf-print/backup.log 2>&1

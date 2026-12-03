@@ -1,0 +1,12 @@
+[Unit]
+Description=Waqf print website
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/waqf-print
+ExecStart=/usr/bin/python3 /opt/waqf-print/web.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
