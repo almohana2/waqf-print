@@ -67,7 +67,7 @@ apt install python3 poppler-utils ghostscript python3-img2pdf python3-pil python
             fonts-noto-core fonts-liberation fonts-hosny-amiri
 
 # 2) المشروع
-git clone https://github.com/<you>/waqf-print /opt/waqf-print && cd /opt/waqf-print
+git clone https://github.com/almohana2/waqf-print /opt/waqf-print && cd /opt/waqf-print
 cp config.example.py config.py          # عدّل: عنوان الطابعة، GOWA، الأرقام، اسم المسجد
 mkdir -p data/lo-home/.config/fontconfig && cp deploy/fontconfig/fonts.conf data/lo-home/.config/fontconfig/
 
